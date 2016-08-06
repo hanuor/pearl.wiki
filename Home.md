@@ -66,11 +66,19 @@ Use class PearlJSON:
 Google's volley for android   
 Apache httpcore.jar   
 Apache httpclient.jar   
-Google's gson library 
-Rohan Dikshit (Website)
-Shantanu Johri (Android)  
+Google's gson library     
+Rohan Dikshit (Website)     
+Shantanu Johri (Android)     
 
------------
+-----------     
+###How it looks like?     
+![](https://s32.postimg.org/7ijw20a5h/Screenshot_2016_08_06_13_41_24_182_nexus6p_portr.png)
+
+
+
+
+---------
+
 ###License
 Copyright 2016 Hanuor Inc.
 
